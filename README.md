@@ -39,7 +39,7 @@ student-mark-calculator/
 - Download or clone the project.
 - Open the project folder in VS Code or a terminal.
 
-## 7. How to Run
+## 7. *How to Run*
 
 Execute the following command:
 
